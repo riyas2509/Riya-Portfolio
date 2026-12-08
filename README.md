@@ -106,25 +106,12 @@ Earlier character implementations and image assets remain inactive for reversibi
 
 ## Evidence and assets
 
-- **EchoNote:** website launched 21 October 2026; product development and validation continue. Feature areas are owner-described pending implementation evidence. Presentation generation is planned.
-- **EchoOS:** concept and development exploration.
-- **LifeCapital:** concept exploration supporting human financial decision-making; not an investment advisory service.
+- **EchoNote:** website launched 21 October 2026; product development and validation continue. Product capability descriptions are clearly distinguished from independently verified implementation evidence.
+- **MallMind AI:** team project with a live website. Riya's individual contribution is limited to the website experience and final presentation redesign.
 - **AMA:** completed AI research internship, April–June 2026. Personal contributions are distinguished from the wider report collection.
-- **Additional projects:** historical context is available, but implementation details and results remain verification pending.
-- **Google Cloud:** ten supplied skill-badge graphics, one intermediate and nine introductory. Earned ownership is owner-confirmed; public issuer verification URLs remain missing. These are not described as professional certifications.
-- **Young Turks:** the approved certificate supports 98.47 percentile and 19 October 2026. Rank 6,111 and Round 2 qualification remain explicitly self-reported.
+- **EchoTech:** company website published at [echotechai.in](https://echotechai.in/).
 
-Real product screenshots, verified prototype/demo links and approved resume PDFs are still missing. Conceptual product illustrations are labeled accordingly. Do not present generated interfaces as authentic screenshots or add unsupported metrics, clients, testimonials or achievements.
-
-Public assets include the unchanged portrait in `public/portrait/` and supplied credential graphics/approved certificate in `public/credentials/`. Add new project assets only after checking their authenticity and permission for public display, then render them with responsive dimensions and meaningful alternative text.
-
-For resumes, place approved files in `public/resumes/` and configure the `resumes` array in `src/data/portfolio.ts`. Null entries intentionally produce an availability note rather than broken downloads.
-
-### Private materials
-
-`reference-materials/` contains source documents, including potentially confidential AMA reports. `.private/` contains the internal evidence inventory, extracted text, previews and backups. Neither directory belongs in public assets. Both are excluded through `.gitignore` and `.vercelignore`; design references are also excluded from Vercel uploads.
-
-Do not publish AMA reports, proprietary tables, company-specific findings or projections. The collection's eight-sector scope does not establish Riya's personal authorship across all sectors. Consult the private evidence review before changing claims. Check exclusions before manually packaging or uploading the project.
+Unfinished concepts and projects without sufficiently documented scope, contribution and supporting evidence are not included in the public project list.
 
 ## Contact
 
