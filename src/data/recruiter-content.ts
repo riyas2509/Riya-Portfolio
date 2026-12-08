@@ -60,7 +60,7 @@ export const recruiterQuestions: RecruiterQuestion[] = [
     id: "roles",
     question: "What kind of roles are you interested in?",
     answer:
-      "I'm especially interested in AI Product Design, UX Strategy, AI Product Management and product innovation roles where I can connect user needs with emerging technology.",
+      "I'm equally interested in opportunities across AI Product Management and Innovation, UX and Product Design, AI Research, and AI Applications and Development. I enjoy connecting user needs, evidence and emerging technology, and I’m open to roles where I can contribute across these areas.",
     published: true,
   },
   {
