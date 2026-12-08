@@ -5,33 +5,38 @@ export const contact = {
   domain: "https://riyas25.vercel.app",
 };
 export const profile = {
-  role: "AI Product Design, Strategy & Innovation",
+  role: "AI & ML Undergraduate · Product, Design & Research",
   headline: {
-    lead: "I turn",
-    focus: "curiosity",
-    bridge: "into",
-    emphasis: "thoughtful",
-    ending: "AI experiences",
+    lead: "I connect",
+    focus: "research, design & AI",
+    bridge: "to shape",
+    emphasis: "useful",
+    ending: "products & experiences",
   },
   supporting:
-    "I explore real problems, design intuitive products and use AI to bring ideas to life.",
-  identity: "AI/ML Student · Founder of EchoTech · Product Design & Innovation",
+    "I work across product management, UX design, AI research and AI-assisted implementation—connecting user needs, evidence and technology from early ideas to working experiences.",
+  identity: "AI & ML Undergraduate · Founder & Solo Builder at EchoTech",
   education: "B.Tech in AI & ML · JG University · Expected 2028",
   competencies: [
     {
-      name: "Product ideation & UX planning",
-      proof: "EchoNote · problem to user flow",
-      href: "/work/echonote#user-flows",
+      name: "Product management & innovation",
+      proof: "EchoNote · product direction & decisions",
+      href: "/work/echonote#decisions",
     },
     {
-      name: "AI-assisted implementation",
-      proof: "EchoNote · tools & integrations",
-      href: "/work/echonote#integrations",
+      name: "UX & product design",
+      proof: "EchoNote · workflows · MallMind AI · website UX",
+      href: "/work/mallmind-ai#design",
     },
     {
-      name: "Industry & AI research",
-      proof: "AMA · research internship",
+      name: "AI research",
+      proof: "AMA · industry research internship",
       href: "/work/ama-research#research",
+    },
+    {
+      name: "AI applications & implementation",
+      proof: "EchoNote · AI-assisted implementation scope",
+      href: "/work/echonote#integrations",
     },
   ],
 };
@@ -86,9 +91,9 @@ export const lenses = [
   {
     id: "design",
     short: "Design & UX",
-    name: "AI Product Design & UX Strategy",
+    name: "Product & UX Design",
     intro:
-      "My primary direction: EchoNote’s UX planning, intended user journeys and interface decisions, with prototype evidence still to be added.",
+      "Explore product structure, user journeys and interface decisions through the work I have contributed to.",
     skills: ["UX planning", "Prototyping", "Workflow design"],
     evidence: "user-flows",
     resume: null,
@@ -96,39 +101,39 @@ export const lenses = [
   {
     id: "product",
     short: "Product management",
-    name: "AI Product Management",
+    name: "Product Management & Innovation",
     intro:
-      "Explore EchoNote’s product vision, feature decisions and workflow priorities—not formal product metrics or validated market outcomes.",
+      "Explore problem framing, product direction, feature thinking and the decisions behind emerging product ideas.",
     skills: ["Product strategy", "Problem framing", "Product ownership"],
     evidence: "decisions",
     resume: null,
   },
   {
     id: "innovation",
-    short: "Innovation & strategy",
-    name: "AI Product Innovation & Technology Strategy",
+    short: "AI exploration",
+    name: "AI & Technology Exploration",
     intro:
-      "Explore EchoOS and LifeCapital concepts alongside the industry opportunities that inform new AI product ideas.",
+      "Explore how research and emerging technology can inform practical product ideas and useful digital experiences.",
     skills: ["AI experimentation", "Comparative analysis", "Product strategy"],
     evidence: "vision",
     resume: null,
   },
   {
     id: "solutions",
-    short: "AI solutions",
-    name: "AI Solutions Consulting & Design",
+    short: "AI applications",
+    name: "AI Applications & Implementation",
     intro:
-      "Connect EchoNote’s workflows and integrations with AMA’s AI opportunity analysis; no client consulting engagement is claimed.",
+      "Explore AI-assisted implementation, workflow design, tools and integrations—with implementation evidence kept distinct from intended product scope.",
     skills: ["Workflow design", "API integration", "AI opportunity mapping"],
     evidence: "integrations",
     resume: null,
   },
   {
     id: "research",
-    short: "Applied research",
-    name: "Applied AI Research & Evaluation",
+    short: "Research",
+    name: "Industry & AI Research",
     intro:
-      "Start with AMA industry research, comparative analysis and relevant AI learning, with assumptions and evidence limits made explicit.",
+      "Explore industry research, comparative analysis and the questions that help assess practical AI opportunities.",
     skills: ["Secondary research", "Data validation", "Literature review"],
     evidence: "research",
     resume: null,
@@ -159,6 +164,7 @@ export type Project = {
   implemented: string[];
   reportedCapabilities?: string[];
   planned: string[];
+  liveUrl?: string;
 };
 export const projects: Project[] = [
   {
@@ -325,6 +331,34 @@ export const projects: Project[] = [
     ],
     planned: [],
   },
+  {
+    slug: "mallmind-ai",
+    name: "MallMind AI",
+    category: "TEAM PROJECT / SMART MALL EXPERIENCE",
+    description: "A multilingual smart-mall experience designed around discovery and navigation at Nexus Ahmedabad One.",
+    summary: "A team-built smart-mall platform concept bringing together a five-floor mall map, store and facility discovery, indoor navigation, multilingual voice interaction and shopping workflows.",
+    status: "Team project · Live website",
+    evidenceLevel: "VERIFIED",
+    evidenceNote: "The CV confirms a live project website and Riya's personal contributions to the website interface, layout and final presentation. Platform-wide feature implementation is a team effort; individual ownership of every feature is not claimed.",
+    kind: "completed",
+    contribution: "Website UX, layout and visual redesign; final presentation redesign and storytelling",
+    roles: ["design", "product"],
+    skills: ["Website UX", "Interface layout", "Visual storytelling", "Project communication"],
+    color: "blue",
+    symbol: "⌖",
+    vision: "Make it easier for mall visitors to discover stores and facilities and understand the spaces and services available to them.",
+    research: "The team project was designed around Nexus Ahmedabad One. The platform scope includes a five-floor mall map, store and facility discovery, indoor navigation, multilingual voice interaction, shopping workflows, and retailer and administrator interfaces. Riya's confirmed individual contribution focused on the website experience and final presentation.",
+    decisions: [
+      "Restructured the website interface, layout and visual presentation to make the platform easier to understand.",
+      "Refined how the product's features and workflows were communicated through the website.",
+      "Redesigned the final presentation's visual identity and storytelling; the team adopted this version for the final presentation."
+    ],
+    next: "Document the individual design decisions and add permission-cleared interface evidence and a concise walkthrough.",
+    tools: [],
+    implemented: ["Website interface and layout redesign", "Final project presentation adopted by the team"],
+    planned: [],
+    liveUrl: "https://mallmind-ai.vercel.app/"
+  },
   ...[
     ["railq", "RailQ"],
     ["instagram-redesign", "Instagram Feature Redesign"],
@@ -364,6 +398,10 @@ export const projects: Project[] = [
     planned: [],
   })),
 ];
+export const publishedProjects = ["echonote", "mallmind-ai", "ama-research"]
+  .map((slug) => projects.find((project) => project.slug === slug))
+  .filter((project): project is Project => Boolean(project));
+
 export const chapters = [
   {
     date: "FOUNDATION / EXPECTED 2028",
@@ -388,9 +426,9 @@ export const chapters = [
   },
   {
     date: "CURRENT EXPLORATIONS",
-    name: "Leaving room for the next question.",
-    place: "EchoOS, LifeCapital & the experiments ahead",
-    text: "I’m exploring AI marketplaces and thoughtful financial decision support, while continuing to learn, experiment and question what would be useful.",
+    name: "Building with purpose.",
+    place: "EchoTech · Product development",
+    text: "I continue developing EchoNote while learning through research, experimentation and practical product work.",
     symbol: "⑂",
   },
 ];
@@ -411,8 +449,8 @@ export const interests = [
     note: "What if we tried…",
     why: "I like connecting a real need with a product possibility, then making its boundaries clearer.",
     example:
-      "EchoOS explores a marketplace for agents, workflows and templates.",
-    href: "/work/echoos#vision",
+      "EchoNote’s product direction connects conversations, decisions and follow-through.",
+    href: "/work/echonote#vision",
   },
   {
     name: "UX & interaction",
@@ -447,8 +485,8 @@ export const interests = [
     note: "Connect the useful pieces",
     why: "I enjoy turning a broad problem into a workflow people can understand and use.",
     example:
-      "LifeCapital explores financial decision workflows with human autonomy at the center.",
-    href: "/work/lifecapital#user-flows",
+      "EchoNote explores how a clear workflow can connect information with action.",
+    href: "/work/echonote#user-flows",
   },
   {
     name: "Continuous learning",
@@ -469,44 +507,57 @@ export type SkillGroup = {
 };
 export const skillGroups: SkillGroup[] = [
   {
-    name: "Product & UX",
+    name: "Product management & innovation",
     skills: [
+      "Problem framing",
       "Product ideation",
+      "Product direction",
+      "Feature and workflow decisions",
+      "Product ownership",
+    ],
+    project: "echonote",
+    evidence: "decisions",
+  },
+  {
+    name: "UX & product design",
+    skills: [
       "UX planning",
-      "Prototyping",
+      "Website UX",
+      "Interface layout",
       "Workflow design",
+      "Visual storytelling",
       "Figma",
       "Canva",
     ],
-    project: "echonote",
-    evidence: "user-flows",
+    project: "mallmind-ai",
+    evidence: "design",
   },
   {
-    name: "AI tools & implementation",
+    name: "AI research & analysis",
     skills: [
-      "Google AI Studio",
-      "Antigravity",
-      "Gemini API exposure",
-      "Firebase",
-      "API integration",
-      "AI-assisted implementation",
-    ],
-    project: "echonote",
-    evidence: "integrations",
-    skillEvidence: { "Gemini API exposure": "/achievements#credentials" },
-  },
-  {
-    name: "Research & analysis",
-    skills: [
+      "Industry research",
       "Secondary research",
       "Data validation",
-      "Technical documentation",
       "Comparative analysis",
       "Literature review",
-      "Industry research",
+      "Survey and interview design",
+      "Technical documentation",
     ],
     project: "ama-research",
     evidence: "research",
+  },
+  {
+    name: "AI applications & implementation",
+    skills: [
+      "Google AI Studio",
+      "Antigravity",
+      "Firebase",
+      "API integration",
+      "AI-assisted implementation",
+      "Workflow design",
+    ],
+    project: "echonote",
+    evidence: "integrations",
   },
 ];
 export const achievements = [
@@ -516,11 +567,11 @@ export const achievements = [
   "Relevant certifications",
 ].map((name) => ({ name, verified: false }));
 export const lensProjectOrder: Record<LensId, string[]> = {
-  design: ["echonote", "lifecapital", "echoos", "ama-research"],
-  product: ["echonote", "echoos", "lifecapital", "ama-research"],
-  innovation: ["echoos", "lifecapital", "echonote", "ama-research"],
-  solutions: ["echonote", "ama-research", "lifecapital", "echoos"],
-  research: ["ama-research", "echonote", "echoos", "lifecapital"],
+  design: ["mallmind-ai", "echonote", "ama-research"],
+  product: ["echonote", "ama-research", "mallmind-ai"],
+  innovation: ["echonote", "mallmind-ai", "ama-research"],
+  solutions: ["echonote", "mallmind-ai", "ama-research"],
+  research: ["ama-research", "echonote", "mallmind-ai"],
 };
 // Per-project destinations keep the same career lens tied to the relevant evidence.
 export const projectLensEvidence: Record<
@@ -542,6 +593,13 @@ export const projectLensEvidence: Record<
     research: "research",
   },
   lifecapital: {
+    design: "user-flows",
+    product: "decisions",
+    innovation: "vision",
+    solutions: "user-flows",
+    research: "research",
+  },
+  "mallmind-ai": {
     design: "user-flows",
     product: "decisions",
     innovation: "vision",

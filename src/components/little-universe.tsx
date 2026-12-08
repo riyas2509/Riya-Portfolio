@@ -219,7 +219,7 @@ export function LittleHero({ compact = false }: { compact?: boolean }) {
             {profile.competencies.map((item, i) => (
               <Link href={item.href} key={item.name}>
                 <span className={`strength-icon strength-${i}`}>
-                  {["✧", "✳", "⌕"][i]}
+                  {["✧", "✳", "⌕", "⌘"][i]}
                 </span>
                 <span>
                   <strong>{item.name}</strong>
@@ -320,7 +320,7 @@ export function LittleStory() {
     "/curiosity-lab#skills",
     "/work/ama-research",
     "/work/echonote",
-    "/work/echoos",
+    "/work/echonote#next",
     "/achievements#credentials",
   ];
   return (
@@ -413,7 +413,7 @@ export function LittleStory() {
                       "AI & ML at JG University",
                       "Research at AMA",
                       "EchoTech & EchoNote",
-                      "EchoOS & LifeCapital",
+                      "Product building & learning",
                       "Learning & milestones",
                     ][i]
                   }
@@ -590,13 +590,7 @@ export function LittleSkills() {
             </div>
             <Link className="toolbox-proof" href={`/work/${group.project}`}>
               Connected project:{" "}
-              {group.project === "ama-research"
-                ? "AMA Industry Research"
-                : group.project === "echonote"
-                  ? "EchoNote"
-                  : group.project === "echoos"
-                    ? "EchoOS"
-                    : "LifeCapital"}
+              {group.project === "ama-research" ? "AMA Industry Research" : "EchoNote"}
               <ArrowUpRight size={16} />
             </Link>
           </div>

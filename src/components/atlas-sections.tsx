@@ -155,7 +155,7 @@ export function Skills() {
             <div className="register-links" aria-live="polite">
               {group.skills.map((skill, i) => (
                 <Link
-                  href={`/work/${group.project}#${active === 3 ? "research" : active === 2 ? "integrations" : "role"}`}
+                  href={`/work/${group.project}#${group.evidence}`}
                   key={skill}
                 >
                   <span className="register-coordinate">
@@ -171,11 +171,9 @@ export function Skills() {
               <span>TRACE TO PROJECT</span>
               {group.project === "ama-research"
                 ? "AMA Industry Research"
-                : group.project === "echonote"
-                  ? "EchoNote"
-                  : group.project === "echoos"
-                    ? "EchoOS"
-                    : "LifeCapital"}
+                : group.project === "mallmind-ai"
+                  ? "MallMind AI"
+                  : "EchoNote"}
               <ArrowUpRight size={18} />
             </Link>
           </div>

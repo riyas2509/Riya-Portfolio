@@ -3,11 +3,11 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { motion } from "motion/react";
-import { ArrowUpRight, Check, ChevronDown, Menu, X } from "lucide-react";
+import { ArrowUpRight, Check, Menu, X } from "lucide-react";
 import {
   lenses,
   lensProjectOrder,
-  projects,
+  publishedProjects,
   projectLensEvidence,
   type LensId,
 } from "@/data/portfolio";
@@ -124,7 +124,7 @@ export function ProjectExplorer({ preview = false }: { preview?: boolean }) {
     else url.searchParams.delete("lens");
     window.history.pushState({}, "", url);
   };
-  const sorted = [...projects.filter((p) => p.kind !== "pending")].sort(
+  const sorted = [...publishedProjects].sort(
     (a, b) =>
       lens && !preview
         ? lensProjectOrder[lens].indexOf(a.slug) -
@@ -143,20 +143,17 @@ export function ProjectExplorer({ preview = false }: { preview?: boolean }) {
               <span className="section-no">01</span> SELECTED WORK
             </p>
             <h2>
-              Welcome to my
+              Selected
               <br />
-              <em>Idea Garden.</em>
+              <em>work.</em>
             </h2>
           </div>
           <div className="section-aside">
             <span className="handnote">
-              A launch. Two concepts.
-              <br />
-              An industry research chapter.
+              Products & industry research.
             </span>
             <p>
-              A few ideas I’m bringing to life, and the research that helps them
-              grow. Status and evidence stay visible.
+              A focused look at products I build and research I contribute to.
             </p>
           </div>
         </div>
@@ -189,23 +186,29 @@ export function ProjectExplorer({ preview = false }: { preview?: boolean }) {
               <div>
                 <span className="eyebrow">
                   {selected?.name ||
-                    "AI PRODUCT DESIGN & UX STRATEGY · MY PRIMARY DIRECTION"}
+                    "FOUR CONNECTED DIRECTIONS · ONE EVIDENCE-LED PORTFOLIO"}
                 </span>
                 <p>
                   {selected?.intro ||
-                    "Design-led product building, with related interests in product management and innovation. Choose a lens to explore the supporting work."}
+                    "Explore product management & innovation, UX & product design, AI research, and AI applications & implementation with equal emphasis. Choose a lens to follow the relevant evidence."}
                 </p>
               </div>
-              {selected && (
-                <div className="competencies">
-                  {selected.skills.map((s) => (
-                    <span key={s}>
-                      <Check size={12} />
-                      {s}
-                    </span>
-                  ))}
-                </div>
-              )}
+              <div className="competencies">
+                {(selected
+                  ? selected.skills
+                  : [
+                      "Product management & innovation",
+                      "UX & product design",
+                      "AI research",
+                      "AI applications & implementation",
+                    ]
+                ).map((s) => (
+                  <span key={s}>
+                    <Check size={12} />
+                    {s}
+                  </span>
+                ))}
+              </div>
             </div>
           </>
         )}
@@ -291,31 +294,10 @@ export function ProjectExplorer({ preview = false }: { preview?: boolean }) {
             </motion.article>
           ))}
         </div>
-        {preview ? (
+        {preview && (
           <Link className="candy-button garden-all" href="/work">
-            Explore the full Idea Garden <ArrowUpRight size={16} />
+            View all work <ArrowUpRight size={17} />
           </Link>
-        ) : (
-          <>
-            <details className="additional-work">
-              <summary>
-                Open notebook{" "}
-                <span>04 projects awaiting verified documentation</span>
-                <ChevronDown size={18} />
-              </summary>
-              <div className="pending-projects">
-                {projects
-                  .filter((p) => p.kind === "pending")
-                  .map((p) => (
-                    <Link href={`/work/${p.slug}`} key={p.slug}>
-                      <span>{p.name}</span>
-                      <span>{p.status}</span>
-                      <ArrowUpRight size={17} />
-                    </Link>
-                  ))}
-              </div>
-            </details>{" "}
-          </>
         )}
       </div>
     </section>

@@ -1,8 +1,8 @@
 # Riya Shah — Little Universe of Big Ideas
 
-A personal portfolio for Riya Shah, an AI/ML undergraduate at JG University (expected graduation: 2028), founder of EchoTech and aspiring AI product design, strategy and innovation professional.
+A personal portfolio for Riya Shah, an AI/ML undergraduate at JG University (expected graduation: 2028), founder of EchoTech and product builder interested in practical AI applications and industry research.
 
-The website combines a pastel interactive workspace, project case studies, an illustrated story, a Curiosity Lab, credentials and recruiter Q&A. Content distinguishes personal experience, work in progress and concepts without inventing outcomes.
+The website presents selected product-building and industry research work, with clear distinctions between individual and team contributions and between ongoing and completed work.
 
 ## Quick start
 
@@ -34,29 +34,29 @@ If the browser shows **ERR_CONNECTION_REFUSED**, start the local server, wait fo
 
 | Route | Purpose |
 | --- | --- |
-| `/` | Short introduction, real portrait, original workspace, featured work and recognition previews |
-| `/work` | Idea Garden with five career filters |
-| `/work/[slug]` | Individual case studies and verification-pending project files |
+| `/` | Focused introduction, selected work and contact |
+| `/work` | Selected product-building and industry research work |
+| `/work/[slug]` | Published case studies with documented contributions |
 | `/about` | Portrait, **How I Think & Work**, team strengths and illustrated professional journey |
 | `/curiosity-lab` | Interactive interests, creative process and evidence-linked skills |
 | `/achievements` | Google Cloud skill badges and approved Young Turks certificate |
 | `/contact` | Existing envelope contact experience and **Before You Ask… ♡** recruiter Q&A |
 
-Project slugs: `echonote`, `echoos`, `lifecapital`, `ama-research`, `railq`, `instagram-redesign`, `ocr-model`, `stock-market-prediction`.
+Published case studies: `echonote`, `mallmind-ai` and `ama-research`. Other concepts and projects remain unpublished until their scope, contribution and supporting evidence are ready.
 
 Old `/projects/[slug]` URLs permanently redirect to `/work/[slug]`, preserving query parameters. Legacy root section fragments are routed to their corresponding destinations in the browser.
 
 ### Career lenses
 
-The same project dataset supports all five lenses. A lens changes ordering, competencies and evidence destinations, not Riya's identity.
+The selected-work page groups evidence by areas of interest. These are ways to explore the work, not claims of seniority or formal job titles.
 
 | URL value | Career lens |
 | --- | --- |
-| `design` | AI Product Design & UX Strategy |
-| `product` | AI Product Management |
-| `innovation` | AI Product Innovation & Technology Strategy |
-| `solutions` | AI Solutions Consulting & Design |
-| `research` | Applied AI Research & Evaluation |
+| `design` | Product & UX Design |
+| `product` | Product Thinking & Development |
+| `innovation` | AI & Technology Exploration |
+| `solutions` | Workflow & AI Applications |
+| `research` | Industry & AI Research |
 
 Example: [http://localhost:3100/work?lens=research](http://localhost:3100/work?lens=research).
 
@@ -106,25 +106,12 @@ Earlier character implementations and image assets remain inactive for reversibi
 
 ## Evidence and assets
 
-- **EchoNote:** website launched 21 October 2026; product development and validation continue. Feature areas are owner-described pending implementation evidence. Presentation generation is planned.
-- **EchoOS:** concept and development exploration.
-- **LifeCapital:** concept exploration supporting human financial decision-making; not an investment advisory service.
+- **EchoNote:** website launched 21 October 2026; product development and validation continue. Product capability descriptions are clearly distinguished from independently verified implementation evidence.
+- **MallMind AI:** team project with a live website. Riya's individual contribution is limited to the website experience and final presentation redesign.
 - **AMA:** completed AI research internship, April–June 2026. Personal contributions are distinguished from the wider report collection.
-- **Additional projects:** historical context is available, but implementation details and results remain verification pending.
-- **Google Cloud:** ten supplied skill-badge graphics, one intermediate and nine introductory. Earned ownership is owner-confirmed; public issuer verification URLs remain missing. These are not described as professional certifications.
-- **Young Turks:** the approved certificate supports 98.47 percentile and 19 October 2026. Rank 6,111 and Round 2 qualification remain explicitly self-reported.
+- **EchoTech:** company website published at [echotechai.in](https://echotechai.in/).
 
-Real product screenshots, verified prototype/demo links and approved resume PDFs are still missing. Conceptual product illustrations are labeled accordingly. Do not present generated interfaces as authentic screenshots or add unsupported metrics, clients, testimonials or achievements.
-
-Public assets include the unchanged portrait in `public/portrait/` and supplied credential graphics/approved certificate in `public/credentials/`. Add new project assets only after checking their authenticity and permission for public display, then render them with responsive dimensions and meaningful alternative text.
-
-For resumes, place approved files in `public/resumes/` and configure the `resumes` array in `src/data/portfolio.ts`. Null entries intentionally produce an availability note rather than broken downloads.
-
-### Private materials
-
-`reference-materials/` contains source documents, including potentially confidential AMA reports. `.private/` contains the internal evidence inventory, extracted text, previews and backups. Neither directory belongs in public assets. Both are excluded through `.gitignore` and `.vercelignore`; design references are also excluded from Vercel uploads.
-
-Do not publish AMA reports, proprietary tables, company-specific findings or projections. The collection's eight-sector scope does not establish Riya's personal authorship across all sectors. Consult the private evidence review before changing claims. Check exclusions before manually packaging or uploading the project.
+Unfinished concepts and projects without sufficiently documented scope, contribution and supporting evidence are not included in the public project list.
 
 ## Contact
 

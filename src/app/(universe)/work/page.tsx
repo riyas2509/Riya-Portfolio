@@ -1,10 +1,10 @@
 import { ProjectExplorer } from "@/components/portfolio";
 export const metadata = {
-  title: "The Idea Garden",
-  description: "Explore my work through five career lenses.",
+  title: "Selected Work",
+  description: "Selected product-building and industry research work.",
   openGraph: {
-    title: "The Idea Garden · Riya Shah",
-    description: "Explore my work through five career lenses.",
+    title: "Selected Work · Riya Shah",
+    description: "Selected product-building and industry research work.",
     url: "/work",
   },
   alternates: { canonical: "/work" },
@@ -12,7 +12,7 @@ export const metadata = {
 export default function Page() {
   return (
     <>
-      <h1 className="sr-only">Project gallery — The Idea Garden</h1>
+      <h1 className="sr-only">Selected work</h1>
       <ProjectExplorer />
     </>
   );
