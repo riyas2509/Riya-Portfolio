@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowUpRight, ChevronDown } from "lucide-react";
-import { projects } from "@/data/portfolio";
+import { publishedProjects } from "@/data/portfolio";
 import { amaResearch } from "@/data/credentials";
 import { caseStories } from "@/data/case-stories";
 import { GardenArt } from "./little-art";
@@ -10,7 +10,7 @@ import { FeatureExplorer, Workflow } from "./case-interactions";
 import { ConceptGallery, HumanAiSummary, JourneyDiagram } from "./case-visuals";
 import { ContactInvite } from "./destination";
 export function caseMetadata(slug: string): Metadata {
-  const project = projects.find((p) => p.slug === slug);
+  const project = publishedProjects.find((p) => p.slug === slug);
   return {
     title: project
       ? `${project.caseTitle || project.name} — Case study`
@@ -32,7 +32,7 @@ export function ProjectCaseStudy({ slug }: { slug: string }) {
     ama = slug === "ama-research",
     pending = project.kind === "pending";
   const story = caseStories[slug];
-  const next = projects[(projects.indexOf(project) + 1) % projects.length];
+  const next = publishedProjects[(publishedProjects.indexOf(project) + 1) % publishedProjects.length];
   const nav = [
     ["overview", "Overview"],
     ["problem", ama ? "Research context" : "Problem & concept"],
