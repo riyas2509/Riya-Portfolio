@@ -393,9 +393,9 @@ export const projects: Project[] = [
     planned: [],
   })),
 ];
-export const publishedProjects = projects.filter(({ slug }) =>
-  ["echonote", "mallmind-ai", "ama-research"].includes(slug),
-);
+export const publishedProjects = ["echonote", "mallmind-ai", "ama-research"]
+  .map((slug) => projects.find((project) => project.slug === slug))
+  .filter((project): project is Project => Boolean(project));
 
 export const chapters = [
   {
