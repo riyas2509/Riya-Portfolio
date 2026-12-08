@@ -1,8 +1,8 @@
 # Riya Shah — Little Universe of Big Ideas
 
-A personal portfolio for Riya Shah, an AI/ML undergraduate at JG University (expected graduation: 2028), founder of EchoTech and aspiring AI product design, strategy and innovation professional.
+A personal portfolio for Riya Shah, an AI/ML undergraduate at JG University (expected graduation: 2028), founder of EchoTech and product builder interested in practical AI applications and industry research.
 
-The website combines a pastel interactive workspace, project case studies, an illustrated story, a Curiosity Lab, credentials and recruiter Q&A. Content distinguishes personal experience, work in progress and concepts without inventing outcomes.
+The website presents selected product-building and industry research work, with clear distinctions between individual and team contributions and between ongoing and completed work.
 
 ## Quick start
 
@@ -34,29 +34,29 @@ If the browser shows **ERR_CONNECTION_REFUSED**, start the local server, wait fo
 
 | Route | Purpose |
 | --- | --- |
-| `/` | Short introduction, real portrait, original workspace, featured work and recognition previews |
-| `/work` | Idea Garden with five career filters |
-| `/work/[slug]` | Individual case studies and verification-pending project files |
+| `/` | Focused introduction, selected work and contact |
+| `/work` | Selected product-building and industry research work |
+| `/work/[slug]` | Published case studies with documented contributions |
 | `/about` | Portrait, **How I Think & Work**, team strengths and illustrated professional journey |
 | `/curiosity-lab` | Interactive interests, creative process and evidence-linked skills |
 | `/achievements` | Google Cloud skill badges and approved Young Turks certificate |
 | `/contact` | Existing envelope contact experience and **Before You Ask… ♡** recruiter Q&A |
 
-Project slugs: `echonote`, `echoos`, `lifecapital`, `ama-research`, `railq`, `instagram-redesign`, `ocr-model`, `stock-market-prediction`.
+Published case studies: `echonote` and `ama-research`. Other concepts and projects remain unpublished until their scope, contribution and supporting evidence are ready.
 
 Old `/projects/[slug]` URLs permanently redirect to `/work/[slug]`, preserving query parameters. Legacy root section fragments are routed to their corresponding destinations in the browser.
 
 ### Career lenses
 
-The same project dataset supports all five lenses. A lens changes ordering, competencies and evidence destinations, not Riya's identity.
+The selected-work page groups evidence by areas of interest. These are ways to explore the work, not claims of seniority or formal job titles.
 
 | URL value | Career lens |
 | --- | --- |
-| `design` | AI Product Design & UX Strategy |
-| `product` | AI Product Management |
-| `innovation` | AI Product Innovation & Technology Strategy |
-| `solutions` | AI Solutions Consulting & Design |
-| `research` | Applied AI Research & Evaluation |
+| `design` | Product & UX Design |
+| `product` | Product Thinking & Development |
+| `innovation` | AI & Technology Exploration |
+| `solutions` | Workflow & AI Applications |
+| `research` | Industry & AI Research |
 
 Example: [http://localhost:3100/work?lens=research](http://localhost:3100/work?lens=research).
 
