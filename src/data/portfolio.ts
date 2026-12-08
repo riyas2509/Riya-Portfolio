@@ -86,27 +86,27 @@ export const lenses = [
   {
     id: "design",
     short: "Design & UX",
-    name: "AI Product Design & UX Strategy",
+    name: "Product & UX Design",
     intro:
-      "My primary direction: EchoNote’s UX planning, intended user journeys and interface decisions, with prototype evidence still to be added.",
+      "Explore product structure, user journeys and interface decisions through the work I have contributed to.",
     skills: ["UX planning", "Prototyping", "Workflow design"],
     evidence: "user-flows",
     resume: null,
   },
   {
     id: "product",
-    short: "Product management",
-    name: "AI Product Management",
+    short: "Product thinking",
+    name: "Product Thinking & Development",
     intro:
-      "Explore EchoNote’s product vision, feature decisions and workflow priorities—not formal product metrics or validated market outcomes.",
+      "Explore how I frame problems, shape product ideas and work through feature and workflow decisions.",
     skills: ["Product strategy", "Problem framing", "Product ownership"],
     evidence: "decisions",
     resume: null,
   },
   {
     id: "innovation",
-    short: "Innovation & strategy",
-    name: "AI Product Innovation & Technology Strategy",
+    short: "AI exploration",
+    name: "AI & Technology Exploration",
     intro:
       "Explore how research and emerging technology can inform practical product ideas and useful digital experiences.",
     skills: ["AI experimentation", "Comparative analysis", "Product strategy"],
@@ -115,20 +115,20 @@ export const lenses = [
   },
   {
     id: "solutions",
-    short: "AI solutions",
-    name: "AI Solutions Consulting & Design",
+    short: "AI applications",
+    name: "Workflow & AI Applications",
     intro:
-      "Connect EchoNote’s workflows and integrations with AMA’s AI opportunity analysis; no client consulting engagement is claimed.",
+      "Explore practical workflows, AI-assisted building and the relationship between technology and user needs.",
     skills: ["Workflow design", "API integration", "AI opportunity mapping"],
     evidence: "integrations",
     resume: null,
   },
   {
     id: "research",
-    short: "Applied research",
-    name: "Applied AI Research & Evaluation",
+    short: "Research",
+    name: "Industry & AI Research",
     intro:
-      "Start with AMA industry research, comparative analysis and relevant AI learning, with assumptions and evidence limits made explicit.",
+      "Explore industry research, comparative analysis and the questions that help assess practical AI opportunities.",
     skills: ["Secondary research", "Data validation", "Literature review"],
     evidence: "research",
     resume: null,
