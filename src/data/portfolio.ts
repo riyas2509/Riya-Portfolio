@@ -567,8 +567,8 @@ export const achievements = [
   "Relevant certifications",
 ].map((name) => ({ name, verified: false }));
 export const lensProjectOrder: Record<LensId, string[]> = {
-  design: ["echonote", "mallmind-ai", "ama-research"],
-  product: ["echonote", "mallmind-ai", "ama-research"],
+  design: ["mallmind-ai", "echonote", "ama-research"],
+  product: ["echonote", "ama-research", "mallmind-ai"],
   innovation: ["echonote", "mallmind-ai", "ama-research"],
   solutions: ["echonote", "mallmind-ai", "ama-research"],
   research: ["ama-research", "echonote", "mallmind-ai"],
