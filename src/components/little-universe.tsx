@@ -219,7 +219,7 @@ export function LittleHero({ compact = false }: { compact?: boolean }) {
             {profile.competencies.map((item, i) => (
               <Link href={item.href} key={item.name}>
                 <span className={`strength-icon strength-${i}`}>
-                  {["✧", "✳", "⌕"][i]}
+                  {["✧", "✳", "⌕", "⌘"][i]}
                 </span>
                 <span>
                   <strong>{item.name}</strong>
