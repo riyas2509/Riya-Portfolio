@@ -5,21 +5,21 @@ export const contact = {
   domain: "https://riyas25.vercel.app",
 };
 export const profile = {
-  role: "AI Product Design, Strategy & Innovation",
+  role: "Product Thinking · AI · Research & Innovation",
   headline: {
     lead: "I turn",
-    focus: "curiosity",
+    focus: "real problems",
     bridge: "into",
-    emphasis: "thoughtful",
-    ending: "AI experiences",
+    emphasis: "useful",
+    ending: "AI products",
   },
   supporting:
-    "I explore real problems, design intuitive products and use AI to bring ideas to life.",
-  identity: "AI/ML Student · Founder of EchoTech · Product Design & Innovation",
+    "I connect research, user needs and emerging technology to shape useful products—from early ideas to working experiences.",
+  identity: "AI & ML Undergraduate · Founder & Solo Builder at EchoTech",
   education: "B.Tech in AI & ML · JG University · Expected 2028",
   competencies: [
     {
-      name: "Product ideation & UX planning",
+      name: "Product ideation & workflow design",
       proof: "EchoNote · problem to user flow",
       href: "/work/echonote#user-flows",
     },
