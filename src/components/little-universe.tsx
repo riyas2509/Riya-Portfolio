@@ -413,7 +413,7 @@ export function LittleStory() {
                       "AI & ML at JG University",
                       "Research at AMA",
                       "EchoTech & EchoNote",
-                      "EchoOS & LifeCapital",
+                      "Product building & learning",
                       "Learning & milestones",
                     ][i]
                   }
