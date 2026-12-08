@@ -5,33 +5,38 @@ export const contact = {
   domain: "https://riyas25.vercel.app",
 };
 export const profile = {
-  role: "AI & ML Undergraduate · Product Builder",
+  role: "AI & ML Undergraduate · Product, Design & Research",
   headline: {
-    lead: "I turn",
-    focus: "real problems",
-    bridge: "into",
+    lead: "I connect",
+    focus: "research, design & AI",
+    bridge: "to shape",
     emphasis: "useful",
-    ending: "AI products",
+    ending: "products & experiences",
   },
   supporting:
-    "I connect research, user needs and emerging technology to shape useful products—from early ideas to working experiences.",
+    "I work across product management, UX design, AI research and AI-assisted implementation—connecting user needs, evidence and technology from early ideas to working experiences.",
   identity: "AI & ML Undergraduate · Founder & Solo Builder at EchoTech",
   education: "B.Tech in AI & ML · JG University · Expected 2028",
   competencies: [
     {
-      name: "Product ideation & workflow design",
-      proof: "EchoNote · problem to user flow",
-      href: "/work/echonote#user-flows",
+      name: "Product management & innovation",
+      proof: "EchoNote · product direction & decisions",
+      href: "/work/echonote#decisions",
     },
     {
-      name: "AI-assisted implementation",
-      proof: "EchoNote · tools & integrations",
-      href: "/work/echonote#integrations",
+      name: "UX & product design",
+      proof: "EchoNote · workflows · MallMind AI · website UX",
+      href: "/work/mallmind-ai#design",
     },
     {
-      name: "Industry & AI research",
-      proof: "AMA · research internship",
+      name: "AI research",
+      proof: "AMA · industry research internship",
       href: "/work/ama-research#research",
+    },
+    {
+      name: "AI applications & implementation",
+      proof: "EchoNote · AI-assisted implementation scope",
+      href: "/work/echonote#integrations",
     },
   ],
 };
@@ -95,10 +100,10 @@ export const lenses = [
   },
   {
     id: "product",
-    short: "Product thinking",
-    name: "Product Thinking & Development",
+    short: "Product management",
+    name: "Product Management & Innovation",
     intro:
-      "Explore how I frame problems, shape product ideas and work through feature and workflow decisions.",
+      "Explore problem framing, product direction, feature thinking and the decisions behind emerging product ideas.",
     skills: ["Product strategy", "Problem framing", "Product ownership"],
     evidence: "decisions",
     resume: null,
@@ -116,9 +121,9 @@ export const lenses = [
   {
     id: "solutions",
     short: "AI applications",
-    name: "Workflow & AI Applications",
+    name: "AI Applications & Implementation",
     intro:
-      "Explore practical workflows, AI-assisted building and the relationship between technology and user needs.",
+      "Explore AI-assisted implementation, workflow design, tools and integrations—with implementation evidence kept distinct from intended product scope.",
     skills: ["Workflow design", "API integration", "AI opportunity mapping"],
     evidence: "integrations",
     resume: null,
@@ -502,44 +507,57 @@ export type SkillGroup = {
 };
 export const skillGroups: SkillGroup[] = [
   {
-    name: "Product & UX",
+    name: "Product management & innovation",
     skills: [
+      "Problem framing",
       "Product ideation",
+      "Product direction",
+      "Feature and workflow decisions",
+      "Product ownership",
+    ],
+    project: "echonote",
+    evidence: "decisions",
+  },
+  {
+    name: "UX & product design",
+    skills: [
       "UX planning",
-      "Prototyping",
+      "Website UX",
+      "Interface layout",
       "Workflow design",
+      "Visual storytelling",
       "Figma",
       "Canva",
     ],
-    project: "echonote",
-    evidence: "user-flows",
+    project: "mallmind-ai",
+    evidence: "design",
   },
   {
-    name: "AI tools & implementation",
+    name: "AI research & analysis",
     skills: [
-      "Google AI Studio",
-      "Antigravity",
-      "Gemini API exposure",
-      "Firebase",
-      "API integration",
-      "AI-assisted implementation",
-    ],
-    project: "echonote",
-    evidence: "integrations",
-    skillEvidence: { "Gemini API exposure": "/achievements#credentials" },
-  },
-  {
-    name: "Research & analysis",
-    skills: [
+      "Industry research",
       "Secondary research",
       "Data validation",
-      "Technical documentation",
       "Comparative analysis",
       "Literature review",
-      "Industry research",
+      "Survey and interview design",
+      "Technical documentation",
     ],
     project: "ama-research",
     evidence: "research",
+  },
+  {
+    name: "AI applications & implementation",
+    skills: [
+      "Google AI Studio",
+      "Antigravity",
+      "Firebase",
+      "API integration",
+      "AI-assisted implementation",
+      "Workflow design",
+    ],
+    project: "echonote",
+    evidence: "integrations",
   },
 ];
 export const achievements = [
