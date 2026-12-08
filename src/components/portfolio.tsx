@@ -7,6 +7,7 @@ import { ArrowUpRight, Check, ChevronDown, Menu, X } from "lucide-react";
 import {
   lenses,
   lensProjectOrder,
+  projects,
   publishedProjects,
   projectLensEvidence,
   type LensId,
