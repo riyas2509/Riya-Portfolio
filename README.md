@@ -42,7 +42,7 @@ If the browser shows **ERR_CONNECTION_REFUSED**, start the local server, wait fo
 | `/achievements` | Google Cloud skill badges and approved Young Turks certificate |
 | `/contact` | Existing envelope contact experience and **Before You Ask… ♡** recruiter Q&A |
 
-Published case studies: `echonote` and `ama-research`. Other concepts and projects remain unpublished until their scope, contribution and supporting evidence are ready.
+Published case studies: `echonote`, `mallmind-ai` and `ama-research`. Other concepts and projects remain unpublished until their scope, contribution and supporting evidence are ready.
 
 Old `/projects/[slug]` URLs permanently redirect to `/work/[slug]`, preserving query parameters. Legacy root section fragments are routed to their corresponding destinations in the browser.
 
