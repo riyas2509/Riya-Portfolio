@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 
 // Run against a running dev or production server. No browser installation needed.
 const base = process.argv[2] || "http://localhost:3000";
-const slugs = ["echonote", "ama-research"];
+const slugs = ["echonote", "mallmind-ai", "ama-research"];
 const paths = [
   "/",
   "/work",
