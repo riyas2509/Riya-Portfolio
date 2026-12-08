@@ -590,13 +590,7 @@ export function LittleSkills() {
             </div>
             <Link className="toolbox-proof" href={`/work/${group.project}`}>
               Connected project:{" "}
-              {group.project === "ama-research"
-                ? "AMA Industry Research"
-                : group.project === "echonote"
-                  ? "EchoNote"
-                  : group.project === "echoos"
-                    ? "EchoOS"
-                    : "LifeCapital"}
+              {group.project === "ama-research" ? "AMA Industry Research" : "EchoNote"}
               <ArrowUpRight size={16} />
             </Link>
           </div>
