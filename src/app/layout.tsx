@@ -8,12 +8,12 @@ export const metadata: Metadata = {
     template: "%s | Riya Shah",
   },
   description:
-    "Riya Shah: AI Product Design, Strategy & Innovation. AI/ML student at JG University, EchoTech founder and research-driven product builder. Explore EchoNote and industry research.",
+    "Riya Shah is an AI & ML undergraduate, product builder and industry research contributor. Explore EchoNote and selected product and research work.",
   alternates: { canonical: "/" },
   openGraph: {
     title: "Riya Shah · Little Universe of Big Ideas",
     description:
-      "I turn curiosity into thoughtful AI experiences. AI Product Design, Strategy & Innovation.",
+      "I turn complex problems into researched product ideas and thoughtful digital experiences.",
     url: "/",
     siteName: "Riya Shah",
     type: "website",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Riya Shah · Little Universe of Big Ideas",
     description:
-      "AI Product Design, Strategy & Innovation. Student, EchoTech founder and research-driven product builder.",
+      "AI & ML undergraduate, product builder and industry research contributor.",
   },
   robots: { index: true, follow: true },
 };
