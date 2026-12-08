@@ -413,6 +413,7 @@ export function GardenArt({ slug }: { slug: string }) {
     echoos: ["ai", "pencil"],
     lifecapital: ["plant", "notebook"],
     "ama-research": ["notebook", "lens"],
+    "mallmind-ai": ["lens", "laptop"],
   };
   const pair = kinds[slug] || ["notebook", "pencil"];
   return (
