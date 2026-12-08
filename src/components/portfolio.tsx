@@ -7,7 +7,7 @@ import { ArrowUpRight, Check, ChevronDown, Menu, X } from "lucide-react";
 import {
   lenses,
   lensProjectOrder,
-  projects,
+  publishedProjects,
   projectLensEvidence,
   type LensId,
 } from "@/data/portfolio";
@@ -124,7 +124,7 @@ export function ProjectExplorer({ preview = false }: { preview?: boolean }) {
     else url.searchParams.delete("lens");
     window.history.pushState({}, "", url);
   };
-  const sorted = [...projects.filter((p) => p.kind !== "pending")].sort(
+  const sorted = [...publishedProjects].sort(
     (a, b) =>
       lens && !preview
         ? lensProjectOrder[lens].indexOf(a.slug) -
@@ -150,10 +150,10 @@ export function ProjectExplorer({ preview = false }: { preview?: boolean }) {
           </div>
           <div className="section-aside">
             <span className="handnote">
-              Products, concepts & research.
+              Products & industry research.
             </span>
             <p>
-              A focused look at what I’m building and exploring.
+              A focused look at products I build and research I contribute to.
             </p>
           </div>
         </div>
