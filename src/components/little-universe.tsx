@@ -320,7 +320,7 @@ export function LittleStory() {
     "/curiosity-lab#skills",
     "/work/ama-research",
     "/work/echonote",
-    "/work/echoos",
+    "/work/echonote#next",
     "/achievements#credentials",
   ];
   return (
