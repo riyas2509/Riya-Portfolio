@@ -53,6 +53,23 @@ export const caseStories: Record<
       "Where should AI assistance stop and human judgment lead?",
     ],
   },
+  "mallmind-ai": {
+    problem:
+      "Visitors need a clear way to discover stores and facilities and orient themselves across a multi-floor mall.",
+    users:
+      "Project context: Nexus Ahmedabad One. This was a team project; the platform scope and Riya's individual contribution are described separately.",
+    flow: [
+      "Explore the mall map",
+      "Find stores and facilities",
+      "Navigate the mall",
+      "Access multilingual assistance"
+    ],
+    questions: [
+      "How can the website communicate a multi-feature platform clearly?",
+      "How should discovery and navigation workflows be introduced to visitors?",
+      "Which interface details need usability testing with real mall visitors?"
+    ],
+  },
   "ama-research": {
     problem:
       "Understanding AI opportunities requires looking at industry workflows, skills and the people doing the work—not technology in isolation.",
