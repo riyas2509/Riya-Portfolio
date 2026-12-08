@@ -394,7 +394,7 @@ export const projects: Project[] = [
   })),
 ];
 export const publishedProjects = projects.filter(({ slug }) =>
-  ["echonote", "ama-research"].includes(slug),
+  ["echonote", "mallmind-ai", "ama-research"].includes(slug),
 );
 
 export const chapters = [
@@ -549,11 +549,11 @@ export const achievements = [
   "Relevant certifications",
 ].map((name) => ({ name, verified: false }));
 export const lensProjectOrder: Record<LensId, string[]> = {
-  design: ["echonote", "lifecapital", "echoos", "ama-research"],
-  product: ["echonote", "echoos", "lifecapital", "ama-research"],
-  innovation: ["echoos", "lifecapital", "echonote", "ama-research"],
-  solutions: ["echonote", "ama-research", "lifecapital", "echoos"],
-  research: ["ama-research", "echonote", "echoos", "lifecapital"],
+  design: ["echonote", "mallmind-ai", "ama-research"],
+  product: ["echonote", "mallmind-ai", "ama-research"],
+  innovation: ["echonote", "mallmind-ai", "ama-research"],
+  solutions: ["echonote", "mallmind-ai", "ama-research"],
+  research: ["ama-research", "echonote", "mallmind-ai"],
 };
 // Per-project destinations keep the same career lens tied to the relevant evidence.
 export const projectLensEvidence: Record<
@@ -575,6 +575,13 @@ export const projectLensEvidence: Record<
     research: "research",
   },
   lifecapital: {
+    design: "user-flows",
+    product: "decisions",
+    innovation: "vision",
+    solutions: "user-flows",
+    research: "research",
+  },
+  "mallmind-ai": {
     design: "user-flows",
     product: "decisions",
     innovation: "vision",
