@@ -30,6 +30,7 @@ export function ProjectCaseStudy({ slug }: { slug: string }) {
   if (!project) notFound();
   const echo = slug === "echonote",
     ama = slug === "ama-research",
+    mallmind = slug === "mallmind-ai",
     pending = project.kind === "pending";
   const story = caseStories[slug];
   const next = publishedProjects[(publishedProjects.indexOf(project) + 1) % publishedProjects.length];
@@ -81,7 +82,9 @@ export function ProjectCaseStudy({ slug }: { slug: string }) {
                 ? "Ahmedabad Management Association · April–June 2026"
                 : echo
                   ? "EchoTech · Product development & validation ongoing"
-                  : "Exploration & documentation"}
+                  : mallmind
+                    ? "Team project · Nexus Ahmedabad One"
+                    : "Exploration & documentation"}
             </p>
           </div>
         </div>
@@ -106,7 +109,9 @@ export function ProjectCaseStudy({ slug }: { slug: string }) {
                 ? "From conversations to clarity and action."
                 : ama
                   ? "Industry context. Human questions."
-                  : "An idea worth exploring."}
+                  : mallmind
+                    ? "A clearer digital way to explore a mall."
+                    : "An idea worth exploring."}
             </h2>
             <p>{project.summary || project.description}</p>
             <div className="case-callout" id="vision">
@@ -151,7 +156,9 @@ export function ProjectCaseStudy({ slug }: { slug: string }) {
             <h2>
               {ama
                 ? "Understand the work before the technology."
-                : "Start with the real question."}
+                : mallmind
+                  ? "Make a complex mall easier to explore."
+                  : "Start with the real question."}
             </h2>
             <p>{story?.problem || project.research}</p>
             {story && <p>{story.users}</p>}
@@ -196,7 +203,9 @@ export function ProjectCaseStudy({ slug }: { slug: string }) {
             <h2>
               {ama
                 ? "From context to a better question."
-                : "Make the next step understandable."}
+                : mallmind
+                  ? "Connect discovery with navigation."
+                  : "Make the next step understandable."}
             </h2>
             {story ? (
               <JourneyDiagram steps={story.flow} research={ama} />
@@ -217,7 +226,9 @@ export function ProjectCaseStudy({ slug }: { slug: string }) {
             <h2>
               {ama
                 ? "Turn a broad field into a clear narrative."
-                : "The choices behind the experience."}
+                : mallmind
+                  ? "Clarify the platform through its website."
+                  : "The choices behind the experience."}
             </h2>
             <div id="decisions">
               {project.decisions.length ? (
@@ -256,7 +267,7 @@ export function ProjectCaseStudy({ slug }: { slug: string }) {
                 diagrams are summaries, not official AMA figures.
               </div>
             ) : (
-              !echo && (
+              !echo && !mallmind && (
                 <div className="evidence-note">
                   Conceptual illustration and proposed flow only. Real product
                   screens and validated prototypes are not supplied.
@@ -312,6 +323,12 @@ export function ProjectCaseStudy({ slug }: { slug: string }) {
                 The April–June 2026 internship is complete. Personal
                 contributions are confirmed; publication and quantified outcomes
                 are not asserted.
+              </p>
+            ) : mallmind ? (
+              <p>
+                The team project website is live. My confirmed individual work
+                focused on the website experience and final presentation; the
+                platform-wide implementation was collaborative.
               </p>
             ) : (
               <p>
