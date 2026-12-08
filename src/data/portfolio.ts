@@ -5,7 +5,7 @@ export const contact = {
   domain: "https://riyas25.vercel.app",
 };
 export const profile = {
-  role: "Product Thinking · AI · Research & Innovation",
+  role: "AI & ML Undergraduate · Product Builder",
   headline: {
     lead: "I turn",
     focus: "real problems",
@@ -108,7 +108,7 @@ export const lenses = [
     short: "Innovation & strategy",
     name: "AI Product Innovation & Technology Strategy",
     intro:
-      "Explore EchoOS and LifeCapital concepts alongside the industry opportunities that inform new AI product ideas.",
+      "Explore how research and emerging technology can inform practical product ideas and useful digital experiences.",
     skills: ["AI experimentation", "Comparative analysis", "Product strategy"],
     evidence: "vision",
     resume: null,
@@ -364,6 +364,10 @@ export const projects: Project[] = [
     planned: [],
   })),
 ];
+export const publishedProjects = projects.filter(({ slug }) =>
+  ["echonote", "ama-research"].includes(slug),
+);
+
 export const chapters = [
   {
     date: "FOUNDATION / EXPECTED 2028",
@@ -388,9 +392,9 @@ export const chapters = [
   },
   {
     date: "CURRENT EXPLORATIONS",
-    name: "Leaving room for the next question.",
-    place: "EchoOS, LifeCapital & the experiments ahead",
-    text: "I’m exploring AI marketplaces and thoughtful financial decision support, while continuing to learn, experiment and question what would be useful.",
+    name: "Building with purpose.",
+    place: "EchoTech · Product development",
+    text: "I continue developing EchoNote while learning through research, experimentation and practical product work.",
     symbol: "⑂",
   },
 ];
@@ -411,8 +415,8 @@ export const interests = [
     note: "What if we tried…",
     why: "I like connecting a real need with a product possibility, then making its boundaries clearer.",
     example:
-      "EchoOS explores a marketplace for agents, workflows and templates.",
-    href: "/work/echoos#vision",
+      "EchoNote’s product direction connects conversations, decisions and follow-through.",
+    href: "/work/echonote#vision",
   },
   {
     name: "UX & interaction",
@@ -447,8 +451,8 @@ export const interests = [
     note: "Connect the useful pieces",
     why: "I enjoy turning a broad problem into a workflow people can understand and use.",
     example:
-      "LifeCapital explores financial decision workflows with human autonomy at the center.",
-    href: "/work/lifecapital#user-flows",
+      "EchoNote explores how a clear workflow can connect information with action.",
+    href: "/work/echonote#user-flows",
   },
   {
     name: "Continuous learning",
