@@ -159,6 +159,7 @@ export type Project = {
   implemented: string[];
   reportedCapabilities?: string[];
   planned: string[];
+  liveUrl?: string;
 };
 export const projects: Project[] = [
   {
@@ -324,6 +325,34 @@ export const projects: Project[] = [
       "Stakeholder databases",
     ],
     planned: [],
+  },
+  {
+    slug: "mallmind-ai",
+    name: "MallMind AI",
+    category: "TEAM PROJECT / SMART MALL EXPERIENCE",
+    description: "A multilingual smart-mall experience designed around discovery and navigation at Nexus Ahmedabad One.",
+    summary: "A team-built smart-mall platform concept bringing together a five-floor mall map, store and facility discovery, indoor navigation, multilingual voice interaction and shopping workflows.",
+    status: "Team project · Live website",
+    evidenceLevel: "VERIFIED",
+    evidenceNote: "The CV confirms a live project website and Riya's personal contributions to the website interface, layout and final presentation. Platform-wide feature implementation is a team effort; individual ownership of every feature is not claimed.",
+    kind: "completed",
+    contribution: "Website UX, layout and visual redesign; final presentation redesign and storytelling",
+    roles: ["design", "product"],
+    skills: ["Website UX", "Interface layout", "Visual storytelling", "Project communication"],
+    color: "blue",
+    symbol: "⌖",
+    vision: "Make it easier for mall visitors to discover stores and facilities and understand the spaces and services available to them.",
+    research: "The team project was designed around Nexus Ahmedabad One. The platform scope includes a five-floor mall map, store and facility discovery, indoor navigation, multilingual voice interaction, shopping workflows, and retailer and administrator interfaces. Riya's confirmed individual contribution focused on the website experience and final presentation.",
+    decisions: [
+      "Restructured the website interface, layout and visual presentation to make the platform easier to understand.",
+      "Refined how the product's features and workflows were communicated through the website.",
+      "Redesigned the final presentation's visual identity and storytelling; the team adopted this version for the final presentation."
+    ],
+    next: "Document the individual design decisions and add permission-cleared interface evidence and a concise walkthrough.",
+    tools: [],
+    implemented: ["Website interface and layout redesign", "Final project presentation adopted by the team"],
+    planned: [],
+    liveUrl: "https://mallmind-ai.vercel.app/"
   },
   ...[
     ["railq", "RailQ"],
