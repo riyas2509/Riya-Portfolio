@@ -294,31 +294,10 @@ export function ProjectExplorer({ preview = false }: { preview?: boolean }) {
             </motion.article>
           ))}
         </div>
-        {preview ? (
+        {preview && (
           <Link className="candy-button garden-all" href="/work">
-            View all work <ArrowUpRight size={16} />
+            View all work <ArrowUpRight size={17} />
           </Link>
-        ) : (
-          <>
-            <details className="additional-work">
-              <summary>
-                Open notebook{" "}
-                <span>04 projects awaiting verified documentation</span>
-                <ChevronDown size={18} />
-              </summary>
-              <div className="pending-projects">
-                {projects
-                  .filter((p) => p.kind === "pending")
-                  .map((p) => (
-                    <Link href={`/work/${p.slug}`} key={p.slug}>
-                      <span>{p.name}</span>
-                      <span>{p.status}</span>
-                      <ArrowUpRight size={17} />
-                    </Link>
-                  ))}
-              </div>
-            </details>{" "}
-          </>
         )}
       </div>
     </section>
