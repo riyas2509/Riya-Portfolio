@@ -3,11 +3,10 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { motion } from "motion/react";
-import { ArrowUpRight, Check, ChevronDown, Menu, X } from "lucide-react";
+import { ArrowUpRight, Check, Menu, X } from "lucide-react";
 import {
   lenses,
   lensProjectOrder,
-  projects,
   publishedProjects,
   projectLensEvidence,
   type LensId,
@@ -187,23 +186,29 @@ export function ProjectExplorer({ preview = false }: { preview?: boolean }) {
               <div>
                 <span className="eyebrow">
                   {selected?.name ||
-                    "AI PRODUCT DESIGN & UX STRATEGY · MY PRIMARY DIRECTION"}
+                    "FOUR CONNECTED DIRECTIONS · ONE EVIDENCE-LED PORTFOLIO"}
                 </span>
                 <p>
                   {selected?.intro ||
-                    "Design-led product building, with related interests in product management and innovation. Choose a lens to explore the supporting work."}
+                    "Explore product management & innovation, UX & product design, AI research, and AI applications & implementation with equal emphasis. Choose a lens to follow the relevant evidence."}
                 </p>
               </div>
-              {selected && (
-                <div className="competencies">
-                  {selected.skills.map((s) => (
-                    <span key={s}>
-                      <Check size={12} />
-                      {s}
-                    </span>
-                  ))}
-                </div>
-              )}
+              <div className="competencies">
+                {(selected
+                  ? selected.skills
+                  : [
+                      "Product management & innovation",
+                      "UX & product design",
+                      "AI research",
+                      "AI applications & implementation",
+                    ]
+                ).map((s) => (
+                  <span key={s}>
+                    <Check size={12} />
+                    {s}
+                  </span>
+                ))}
+              </div>
             </div>
           </>
         )}
