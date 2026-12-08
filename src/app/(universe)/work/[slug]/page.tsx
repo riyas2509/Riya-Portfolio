@@ -1,10 +1,10 @@
-import { projects } from "@/data/portfolio";
+import { publishedProjects } from "@/data/portfolio";
 import {
   caseMetadata,
   ProjectCaseStudy,
 } from "@/components/project-case-study";
 export function generateStaticParams() {
-  return projects.map((p) => ({ slug: p.slug }));
+  return publishedProjects.map((p) => ({ slug: p.slug }));
 }
 export async function generateMetadata({
   params,
