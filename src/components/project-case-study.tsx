@@ -26,7 +26,7 @@ export function caseMetadata(slug: string): Metadata {
   };
 }
 export function ProjectCaseStudy({ slug }: { slug: string }) {
-  const project = projects.find((p) => p.slug === slug);
+  const project = publishedProjects.find((p) => p.slug === slug);
   if (!project) notFound();
   const echo = slug === "echonote",
     ama = slug === "ama-research",
