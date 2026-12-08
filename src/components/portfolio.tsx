@@ -143,20 +143,17 @@ export function ProjectExplorer({ preview = false }: { preview?: boolean }) {
               <span className="section-no">01</span> SELECTED WORK
             </p>
             <h2>
-              Welcome to my
+              Selected
               <br />
-              <em>Idea Garden.</em>
+              <em>work.</em>
             </h2>
           </div>
           <div className="section-aside">
             <span className="handnote">
-              A launch. Two concepts.
-              <br />
-              An industry research chapter.
+              Products, concepts & research.
             </span>
             <p>
-              A few ideas I’m bringing to life, and the research that helps them
-              grow. Status and evidence stay visible.
+              A focused look at what I’m building and exploring.
             </p>
           </div>
         </div>
@@ -293,7 +290,7 @@ export function ProjectExplorer({ preview = false }: { preview?: boolean }) {
         </div>
         {preview ? (
           <Link className="candy-button garden-all" href="/work">
-            Explore the full Idea Garden <ArrowUpRight size={16} />
+            View all work <ArrowUpRight size={16} />
           </Link>
         ) : (
           <>
