@@ -5,7 +5,7 @@ import Link from "next/link";
 import { motion } from "motion/react";
 import { ArrowDown, ArrowUpRight, ArrowRight, MoveUpRight, Sparkles } from "lucide-react";
 import { publishedProjects, contact } from "@/data/portfolio";
-import { useMotionPreferences } from "@/components/motion-preferences";
+import { MotionToggle, useMotionPreferences } from "@/components/motion-preferences";
 
 const ImmersiveScene = dynamic(() => import("./immersive-scene"), {
   ssr: false,
@@ -160,7 +160,7 @@ export default function ImmersivePortfolio() {
         <h2>Let’s make<br /><em>something matter.</em></h2>
         <p className="imm-contact-copy">I’m interested in thoughtful teams, meaningful problems and opportunities across product, design, research and AI innovation.</p>
         <div className="imm-contact-actions"><a className="imm-button imm-button-primary" href={contact.email}>Start a conversation <ArrowUpRight size={16} /></a><a href={contact.linkedin} target="_blank" rel="noreferrer">LinkedIn <ArrowUpRight size={15} /></a><a href={contact.github} target="_blank" rel="noreferrer">GitHub <ArrowUpRight size={15} /></a></div>
-        <div className="imm-contact-bottom"><span>RIYA SHAH · PRODUCT / AI / RESEARCH</span><a href="#top">BACK TO TOP ↑</a><span>BUILT WITH CURIOSITY.</span></div>
+        <div className="imm-contact-bottom"><span>RIYA SHAH · PRODUCT / AI / RESEARCH</span><MotionToggle /><a href="#top">BACK TO TOP ↑</a><span>BUILT WITH CURIOSITY.</span></div>
       </section>
     </div>
   );
