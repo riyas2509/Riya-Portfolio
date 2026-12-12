@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Riya Shah · Product / AI / Research",
     description:
-      "I turn complex problems into researched product ideas and thoughtful digital experiences.",
+      "I turn complex questions into clear possibilities through product thinking, research and human-centred AI.",
     url: "/",
     siteName: "Riya Shah",
     type: "website",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Riya Shah · Product / AI / Research",
     description:
-      "AI & ML undergraduate, product builder and industry research contributor.",
+      "AI & ML undergraduate, product builder and researcher exploring human-centred AI.",
   },
   robots: { index: true, follow: true },
 };
