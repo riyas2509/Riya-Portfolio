@@ -328,3 +328,11 @@ html.has-portfolio-companion body,html.has-portfolio-companion body a,html.has-p
  .portfolio-world-recruiter a { font-size:9px; padding:9px 11px; }
 }
 @media (prefers-reduced-motion:reduce) { .portfolio-cursor-bot { display:none !important; } }
+
+.award-pill-world { border:1px solid #bba9c5; background:#fffaf4c9; color:#6c557d !important; cursor:pointer; }
+.award-pill-world:hover { background:#f1eaf7; box-shadow:0 10px 24px #8061a61a; }
+.award-hero-actions { row-gap:14px; }
+@media (max-width:700px) {
+ .award-hero-actions { align-items:flex-start; }
+ .award-pill-world { min-height:46px; }
+}
