@@ -277,3 +277,54 @@
 
 html.has-portfolio-companion body,html.has-portfolio-companion body a,html.has-portfolio-companion body button { cursor:none; }
 @media (pointer:coarse),(prefers-reduced-motion:reduce) { html.has-portfolio-companion body,html.has-portfolio-companion body a,html.has-portfolio-companion body button { cursor:auto; } }
+
+
+/* Refined companion + architectural exploration direction */
+.portfolio-cursor-bot { position:fixed; z-index:260; top:0; left:0; width:38px; height:38px; margin:-19px 0 0 -19px; pointer-events:none; display:grid; place-items:center; will-change:transform; transition:filter .25s; }
+.cursor-bot-orbit { position:absolute; inset:1px; border:1px solid #8d73a8a6; border-radius:50%; transform:rotate(-28deg) scaleX(.78); transition:transform .28s,border-color .28s; }
+.cursor-bot-core { position:relative; width:13px; height:13px; border-radius:50%; background:radial-gradient(circle at 35% 30%,#fffdf8 0%,#cbb7dc 42%,#8061a6 100%); box-shadow:0 0 0 4px #fff9f2b8,0 2px 12px #604a7855; transition:transform .22s; }
+.cursor-bot-core i { position:absolute; inset:3px; border-radius:50%; background:#fffaf4; opacity:.9; }
+.cursor-bot-trail { position:absolute; width:5px; height:5px; right:1px; bottom:3px; border-radius:50%; background:#d4b6c8; box-shadow:0 0 0 3px #d4b6c833; }
+.portfolio-cursor-bot.is-hovering .cursor-bot-orbit { transform:rotate(18deg) scale(1.12); border-color:#b17f9f; }
+.portfolio-cursor-bot.is-hovering .cursor-bot-core { transform:scale(1.38); }
+.portfolio-cursor-bot.is-pressed .cursor-bot-core { transform:scale(.82); }
+.portfolio-guide-trigger { background:linear-gradient(145deg,#947eaa,#725b8a) !important; box-shadow:0 12px 34px #59436b30 !important; }
+.guide-monogram { color:#fffaf4; font:italic 22px Georgia,serif; letter-spacing:-.08em; }
+.guide-monogram span,.guide-avatar span span { color:#e9d7e5; }
+.guide-avatar { background:linear-gradient(145deg,#a28ab5,#725a88) !important; border-radius:50% !important; }
+.guide-avatar > span { color:#fffaf4; font:italic 21px Georgia,serif; }
+.portfolio-guide-panel { border-radius:18px !important; padding:20px !important; }
+.guide-panel-head { padding-bottom:16px !important; }
+.guide-panel-head strong { font-size:12px !important; letter-spacing:.01em; }
+.guide-panel-head span { font-size:9px !important; }
+.guide-message { font-size:11px !important; line-height:1.7 !important; }
+.guide-destinations { gap:2px !important; }
+.guide-destinations > button { padding:10px 7px !important; border-radius:8px !important; }
+.guide-destinations > button:hover { background:#f2edf4 !important; transform:translateX(2px) !important; }
+.guide-destination-index { width:28px; color:#a18ba9; font:9px "Trebuchet MS",Arial,sans-serif; letter-spacing:.04em; }
+.guide-destinations strong { font-size:11px !important; font-weight:600 !important; }
+.guide-destinations small { font-size:9px !important; }
+.guide-panel-actions { display:grid; gap:11px; margin-top:14px; }
+.guide-world-button { justify-content:space-between; border-radius:8px !important; background:#8061a6 !important; padding:13px 14px !important; }
+.guide-work-link { display:flex; justify-content:center; align-items:center; gap:5px; color:#725b86 !important; font-size:10px; }
+.guide-disclosure { display:block !important; margin-top:14px !important; color:#a095a5 !important; font-size:8px !important; line-height:1.5 !important; }
+.portfolio-world-overlay { background:#f8f3ee !important; }
+.portfolio-world-topbar { padding:22px 28px !important; }
+.portfolio-world-topbar > div { gap:11px !important; }
+.portfolio-world-topbar strong { font:9px "Trebuchet MS",Arial,sans-serif !important; letter-spacing:.16em !important; }
+.portfolio-world-topbar small { color:#827487 !important; font-size:9px !important; }
+.portfolio-world-topbar button { border-radius:5px !important; background:#fffaf4e8 !important; padding:10px 13px !important; }
+.portfolio-world-controls { bottom:22px !important; border-radius:6px !important; padding:12px 16px !important; background:#fffaf4e8 !important; }
+.portfolio-world-controls span { font-size:9px !important; letter-spacing:.02em; }
+.portfolio-world-recruiter { position:absolute; z-index:3; top:88px; right:28px; }
+.portfolio-world-recruiter a { display:flex; align-items:center; gap:8px; padding:11px 14px; border:1px solid #d8ccdc; border-radius:5px; background:#fffaf4e8; color:#654d78; font-size:10px; }
+.world-place-label { min-width:126px !important; padding:9px 12px !important; border-radius:4px !important; background:#fffaf4ed !important; box-shadow:0 8px 24px #4b3a5718 !important; }
+.world-place-label span { color:#a184a0 !important; font:8px "Trebuchet MS",Arial,sans-serif !important; letter-spacing:.12em; text-transform:uppercase; }
+.world-place-label strong { margin-top:4px; color:#51415d !important; font:500 12px "Trebuchet MS",Arial,sans-serif !important; }
+@media (pointer:coarse),(max-width:700px) {
+ .portfolio-world-topbar { padding:13px !important; }
+ .portfolio-world-topbar strong { font-size:8px !important; }
+ .portfolio-world-recruiter { top:68px; right:13px; }
+ .portfolio-world-recruiter a { font-size:9px; padding:9px 11px; }
+}
+@media (prefers-reduced-motion:reduce) { .portfolio-cursor-bot { display:none !important; } }
