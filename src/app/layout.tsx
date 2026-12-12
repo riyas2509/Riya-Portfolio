@@ -4,14 +4,14 @@ import { MotionPreferences } from "@/components/motion-preferences";
 export const metadata: Metadata = {
   metadataBase: new URL("https://riyas25.vercel.app"),
   title: {
-    default: "Riya Shah — Little Universe of Big Ideas",
+    default: "Riya Shah — Product, AI & Research",
     template: "%s | Riya Shah",
   },
   description:
     "Riya Shah is an AI & ML undergraduate, product builder and industry research contributor. Explore EchoNote and selected product and research work.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Riya Shah · Little Universe of Big Ideas",
+    title: "Riya Shah · Product / AI / Research",
     description:
       "I turn complex problems into researched product ideas and thoughtful digital experiences.",
     url: "/",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Riya Shah · Little Universe of Big Ideas",
+    title: "Riya Shah · Product / AI / Research",
     description:
       "AI & ML undergraduate, product builder and industry research contributor.",
   },
