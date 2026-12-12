@@ -41,7 +41,7 @@ export function Header() {
         <Link className="wordmark" href="/" aria-label="Riya Shah home">
           <AtlasMark />
           <span className="brand-name">Riya Shah</span>
-          <span className="brand-descriptor">little universe ♡</span>
+          <span className="brand-descriptor">PRODUCT / AI / RESEARCH</span>
         </Link>
         <nav className="desktop-nav" aria-label="Main navigation">
           {navigation.map(([label, href]) => (
@@ -310,7 +310,7 @@ export function Footer() {
         <AtlasMark />
         <span className="brand-name">Riya Shah</span>
       </Link>
-      <span>Riya’s Little Universe of Big Ideas · 2026</span>
+      <span>Riya Shah · Product / AI / Research · 2026</span>
       <nav aria-label="Footer navigation">
         <Link href="/work">Work</Link>
         <Link href="/about">About</Link>
