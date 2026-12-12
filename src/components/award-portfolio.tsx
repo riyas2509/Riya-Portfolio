@@ -5,7 +5,6 @@ import Link from "next/link";
 import { motion } from "motion/react";
 import {
   ArrowDownRight,
-  ArrowRight,
   ArrowUpRight,
   Asterisk,
   MoveUpRight,
@@ -59,7 +58,7 @@ export default function AwardPortfolio() {
   const transition = reduced ? { duration: 0 } : { duration: 0.7, ease: "easeOut" as const };
 
   return (
-    <main className="award-world">
+    <div className="award-world">
       <section className="award-hero" id="top">
         <div className="award-hero-top">
           <span className="award-index"><i /> INDEPENDENTLY CURIOUS, INTENTIONALLY HUMAN</span>
@@ -184,6 +183,6 @@ export default function AwardPortfolio() {
         <div className="award-signoff-art"><div className="signoff-loop loop-a" /><div className="signoff-loop loop-b" /><span>THE NEXT<br /><em>GOOD THING</em><br />STARTS HERE.</span></div>
         <div className="award-signoff-copy"><div className="award-section-label"><span>05</span> THE NEXT CHAPTER</div><p className="award-overline">OPEN TO GOOD QUESTIONS & GOOD PEOPLE</p><h2>Have something<br /><em>interesting in mind?</em></h2><p>I'm interested in thoughtful teams, meaningful problems and opportunities across product, experience, research and AI.</p><a className="award-pill award-pill-dark" href="mailto:riyamshah2509@gmail.com">Let's start a conversation <MoveUpRight size={16} /></a><div className="award-socials"><a href="https://www.linkedin.com/in/riya-shah-335056290/" target="_blank" rel="noreferrer">LINKEDIN <ArrowUpRight size={13} /></a><a href="https://github.com/riyas2509" target="_blank" rel="noreferrer">GITHUB <ArrowUpRight size={13} /></a><Link href="/contact">CONTACT PAGE <ArrowUpRight size={13} /></Link></div></div>
       </section>
-    </main>
+    </div>
   );
 }
