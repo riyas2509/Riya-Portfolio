@@ -1,13 +1,5 @@
-import { LittleHero } from "@/components/little-universe";
-import { ProjectExplorer } from "@/components/portfolio";
-import { ContactInvite } from "@/components/destination";
+import AwardPortfolio from "@/components/award-portfolio";
 
 export default function Home() {
-  return (
-    <>
-      <LittleHero compact />
-      <ProjectExplorer preview />
-      <ContactInvite />
-    </>
-  );
+  return <AwardPortfolio />;
 }
