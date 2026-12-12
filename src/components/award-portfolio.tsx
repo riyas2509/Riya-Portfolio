@@ -6,6 +6,7 @@ import { motion } from "motion/react";
 import {
   ArrowDownRight,
   ArrowUpRight,
+  Compass,
   Asterisk,
   MoveUpRight,
   Sparkles,
@@ -77,7 +78,8 @@ export default function AwardPortfolio() {
               I’m Riya Shah — an AI &amp; ML student exploring how thoughtful products, human experience and emerging technology can move ideas forward.
             </motion.p>
             <motion.div className="award-hero-actions" initial={reduced ? false : { opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ ...transition, delay: reduced ? 0 : 0.24 }}>
-              <a className="award-pill award-pill-dark" href="#work">Explore selected work <ArrowDownRight size={16} /></a>
+              <a className="award-pill award-pill-dark" href="#work">View selected work <ArrowDownRight size={16} /></a>
+              <button className="award-pill award-pill-world" type="button" onClick={() => window.dispatchEvent(new Event("portfolio:open-world"))}><Compass size={15} /> Explore the world</button>
               <Link className="award-underlink" href="/about">A little more about me <ArrowUpRight size={15} /></Link>
             </motion.div>
           </div>
