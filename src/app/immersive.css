@@ -10,9 +10,9 @@
   --imm-acid: #c9ff4a;
   --imm-blue: #7e9cff;
   --imm-coral: #ff795f;
-  --imm-mono: "DM Mono", monospace;
-  --imm-sans: "Manrope", Arial, sans-serif;
-  --imm-serif: "Playfair Display", Georgia, serif;
+  --imm-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --imm-sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --imm-serif: Iowan Old Style, "Palatino Linotype", "Book Antiqua", Georgia, serif;
 }
 html { scroll-behavior: smooth; scroll-padding-top: 100px; }
 body { background: var(--imm-bg) !important; color: var(--imm-text) !important; font-family: var(--imm-sans) !important; }
@@ -223,4 +223,40 @@ body { background: var(--imm-bg) !important; color: var(--imm-text) !important; 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior:auto; }
   .imm-project, .imm-button, .imm-capability-grid a { transition:none !important; }
+}
+
+
+/* Shared dark editorial system for the supporting routes and case studies. */
+.case-page { background:var(--imm-bg) !important; color:var(--imm-text) !important; }
+.case-hero .case-back, .case-hero .eyebrow, .case-meta span, .case-nav > span { color:var(--imm-muted) !important; }
+.case-title-row h1, .case-section h2, .case-banner h2 { color:var(--imm-text) !important; }
+.case-title-row p, .case-meta p, .case-section > p, .case-section li, .decision p, .workflow-note { color:#aeb5c0 !important; }
+.case-meta, .case-section, .decision { border-color:var(--imm-line) !important; }
+.case-banner, .feature-detail, .workflow button, .human-ai-summary, .concept-gallery figure, .asset-placeholder, .case-callout { background:var(--imm-panel-2) !important; border-color:var(--imm-line) !important; color:var(--imm-text) !important; }
+.case-callout, .feature-detail h3, .feature-detail p, .feature-detail > span, .asset-placeholder h3, .asset-placeholder p, .asset-placeholder > span { color:var(--imm-text) !important; }
+.case-nav a, .case-next-project { color:var(--imm-muted) !important; }
+.case-nav a:hover, .case-next-project:hover { color:var(--imm-acid) !important; }
+.feature-options button { border-color:var(--imm-line) !important; color:var(--imm-muted) !important; background:transparent !important; }
+.feature-options button.active, .workflow button.active { background:var(--imm-acid) !important; color:var(--imm-bg) !important; border-color:var(--imm-acid) !important; }
+.case-tools span, .evidence-note { border-color:var(--imm-line) !important; color:var(--imm-muted) !important; background:rgba(255,255,255,.025) !important; }
+.destination-intro, .about-portrait, .little-story, .little-lab, .little-skills, .contact-page, .credentials-page, .work-section { color:var(--imm-text) !important; }
+.destination-intro h1, .about-portrait h1, .little-section-heading h2, .little-contact-copy h1, .contact-invitation h2 { color:var(--imm-text) !important; }
+.destination-intro em, .about-portrait em, .little-section-heading em, .little-contact-copy h1 em { color:var(--imm-acid) !important; }
+.destination-intro > p:last-child, .about-portrait p:not(.petal-eyebrow), .case-section p, .little-story p, .little-lab p, .little-skills p { color:var(--imm-muted) !important; }
+.about-portrait figure, .little-strengths, .lens-intro, .hero-process-disclosure > summary, .little-process-detail, .journey-reflection, .curiosity-desk, .curiosity-note, .toolbox-content, .skill-charms, .badge-collection li, .human-ai-summary { background:var(--imm-panel) !important; border:1px solid var(--imm-line) !important; box-shadow:none !important; color:var(--imm-text) !important; }
+.about-portrait figcaption, .little-strengths strong, .little-process-detail, .journey-reflection, .toolbox-content, .badge-collection li, .skill-charms { color:var(--imm-text) !important; }
+.little-hero, .little-hero-main, .workspace-composition, .workspace-room { background:transparent !important; }
+.petal-eyebrow, .eyebrow, .section-no, .case-section .eyebrow { color:var(--imm-acid) !important; }
+.candy-button, .soft-button { border-radius:2px !important; box-shadow:none !important; }
+.candy-button { background:var(--imm-acid) !important; color:var(--imm-bg) !important; }
+.soft-button { background:transparent !important; border:1px solid var(--imm-line) !important; color:var(--imm-text) !important; }
+.project-card, .recognition-pair > a, .little-process-detail, .little-contact-copy, .contact-cloud { background:var(--imm-panel) !important; border-color:var(--imm-line) !important; color:var(--imm-text) !important; }
+.project-card h3, .project-card strong, .little-process-detail strong, .recognition-pair h3 { color:var(--imm-text) !important; }
+.project-card p, .project-card small, .recognition-pair p, .recognition-pair span { color:var(--imm-muted) !important; }
+.badge-collection li { border-radius:3px !important; }
+@media (max-width: 650px) {
+  .case-body { grid-template-columns:1fr !important; gap:25px !important; }
+  .case-nav { position:relative !important; top:auto !important; display:flex; flex-wrap:wrap; gap:10px 16px; }
+  .case-nav > span { width:100%; }
+  .case-nav a { padding:4px 0 !important; }
 }
