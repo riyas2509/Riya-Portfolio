@@ -27,6 +27,12 @@ export default function PortfolioCompanion() {
   const cursorY = useSpring(y, { stiffness: 380, damping: 32, mass: 0.42 });
 
   useEffect(() => {
+    const openWorld = () => setWorldOpen(true);
+    window.addEventListener("portfolio:open-world", openWorld);
+    return () => window.removeEventListener("portfolio:open-world", openWorld);
+  }, []);
+
+  useEffect(() => {
     const finePointer = window.matchMedia("(pointer: fine)").matches;
     if (!finePointer || reduced) return;
     document.documentElement.classList.add("has-portfolio-companion");
