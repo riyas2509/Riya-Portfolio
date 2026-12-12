@@ -34,7 +34,7 @@ If the browser shows **ERR_CONNECTION_REFUSED**, start the local server, wait fo
 
 ## Visual direction
 
-The current homepage is a fresh editorial direction: deep graphite surfaces, acid-lime signals, orbital 3D geometry, restrained motion and large typographic statements. The interactive 3D scene is lazy-loaded and remains decorative; the content and navigation stay usable without WebGL. Motion follows the system reduced-motion preference. Existing project case studies and supporting routes remain available and use the shared visual system.
+The current homepage is a fresh editorial direction: deep graphite surfaces, acid-lime signals, orbital 3D geometry, restrained motion and large typographic statements. The interactive 3D scene is lazy-loaded and remains decorative; the content and navigation stay usable without WebGL. Motion follows the system and in-site reduced-motion preferences. Existing project case studies and supporting routes remain available and use the shared visual system.
 
 ## Pages
 
