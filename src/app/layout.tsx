@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { MotionPreferences } from "@/components/motion-preferences";
+import PortfolioCompanion from "@/components/portfolio-companion";
 export const metadata: Metadata = {
   metadataBase: new URL("https://riyas25.vercel.app"),
   title: {
@@ -33,7 +34,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
-        <MotionPreferences>{children}</MotionPreferences>
+        <MotionPreferences>{children}<PortfolioCompanion /></MotionPreferences>
       </body>
     </html>
   );
