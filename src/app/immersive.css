@@ -55,6 +55,7 @@ body { background: var(--imm-bg) !important; color: var(--imm-text) !important; 
 .imm-text-link, .imm-arrow-link { display:inline-flex; align-items:center; gap:10px; color:var(--imm-text) !important; font:10px var(--imm-mono); text-transform:uppercase; letter-spacing:.06em; text-decoration:none; }
 .imm-scene-wrap { position:absolute; z-index:1; width:min(54vw, 760px); height:min(62vw, 700px); right:1.5%; top:50%; transform:translateY(-48%); pointer-events:none; }
 .immersive-scene, .scene-fallback { position:absolute; inset:0; }
+.immersive-scene { pointer-events:auto; }
 .immersive-scene canvas { width:100% !important; height:100% !important; }
 .scene-fallback { display:grid; place-items:center; }
 .scene-fallback span { width:42%; aspect-ratio:1; border:1px solid var(--imm-acid); border-radius:50%; box-shadow:0 0 90px rgba(201,255,74,.12), inset 0 0 70px rgba(126,156,255,.12); }
