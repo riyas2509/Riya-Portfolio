@@ -260,3 +260,8 @@ body { background: var(--imm-bg) !important; color: var(--imm-text) !important; 
   .case-nav > span { width:100%; }
   .case-nav a { padding:4px 0 !important; }
 }
+
+.motion-toggle { border:1px solid var(--imm-line); background:transparent; color:var(--imm-muted); padding:8px 10px; font:8px var(--imm-mono); text-transform:uppercase; cursor:pointer; }
+.motion-toggle:hover, .motion-toggle[aria-pressed="true"] { color:var(--imm-acid); border-color:var(--imm-acid); }
+html[data-reduced-motion="true"] { scroll-behavior:auto !important; }
+html[data-reduced-motion="true"] *, html[data-reduced-motion="true"] *::before, html[data-reduced-motion="true"] *::after { scroll-behavior:auto !important; animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important; }
