@@ -33,7 +33,7 @@ function Core({ reduced }: { reduced: boolean }) {
       <Float speed={reduced ? 0 : 1.1} rotationIntensity={reduced ? 0 : 0.12} floatIntensity={reduced ? 0 : 0.18}>
         <mesh ref={core} scale={1.08}>
           <icosahedronGeometry args={[1, 5]} />
-          <MeshDistortMaterial color="#c9ff4a" roughness={0.22} metalness={0.55} distort={0.24} speed={1.2} />
+          <MeshDistortMaterial color="#c9ff4a" roughness={0.22} metalness={0.55} distort={reduced ? 0 : 0.24} speed={reduced ? 0 : 1.2} />
         </mesh>
       </Float>
       <group ref={ringA} rotation={[1.12, 0.2, -0.28]}>
