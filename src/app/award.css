@@ -274,3 +274,6 @@
  .portfolio-world-mobile div { display:flex; gap:4px; }
 }
 @media (prefers-reduced-motion:reduce) { .portfolio-cursor-bot { display:none; } }
+
+html.has-portfolio-companion body,html.has-portfolio-companion body a,html.has-portfolio-companion body button { cursor:none; }
+@media (pointer:coarse),(prefers-reduced-motion:reduce) { html.has-portfolio-companion body,html.has-portfolio-companion body a,html.has-portfolio-companion body button { cursor:auto; } }
