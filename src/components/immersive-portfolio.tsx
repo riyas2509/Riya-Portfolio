@@ -19,7 +19,7 @@ const reveal = {
 
 export default function ImmersivePortfolio() {
   const { reduced } = useMotionPreferences();
-  const transition = reduced ? { duration: 0 } : { duration: 0.72, ease: [0.22, 1, 0.36, 1] as const };
+  const transition = reduced ? { duration: 0 } : { duration: 0.72, ease: "easeOut" };
 
   return (
     <div className="immersive-site">
