@@ -217,7 +217,7 @@
 /* Companion cursor and explorable portfolio world */
 .award-world { cursor: none; }
 .award-world a,.award-world button { cursor: none; }
-.portfolio-cursor-bot { position:fixed; z-index:150; top:0; left:0; width:38px; height:38px; margin:-19px 0 0 -19px; pointer-events:none; display:grid; place-items:center; }
+.portfolio-cursor-bot { position:fixed; z-index:250; top:0; left:0; width:38px; height:38px; margin:-19px 0 0 -19px; pointer-events:none; display:grid; place-items:center; }
 .cursor-bot-aura { position:absolute; inset:0; border:1px solid #8061a666; border-radius:50%; background:#e9dff45c; box-shadow:0 4px 18px #8061a622; transition:transform .2s,background .2s; }
 .cursor-bot-face { position:relative; width:20px; height:15px; border-radius:8px 8px 7px 7px; background:#8061a6; display:flex; justify-content:center; align-items:center; gap:5px; box-shadow:inset 0 2px 3px #fff7; }
 .cursor-bot-face i { width:3px; height:4px; border-radius:50%; background:#fff9f2; }
