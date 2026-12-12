@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     template: "%s | Riya Shah",
   },
   description:
-    "Riya Shah is an AI & ML undergraduate, product builder and industry research contributor. Explore EchoNote and selected product and research work.",
+    "Riya Shah is an AI & ML undergraduate, product builder and researcher exploring human-centred AI, product thinking, UX and industry research.",
   alternates: { canonical: "/" },
   openGraph: {
     title: "Riya Shah · Product / AI / Research",
