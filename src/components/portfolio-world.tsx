@@ -111,9 +111,9 @@ export default function PortfolioWorld({ onClose, onNavigate }: { onClose: () =>
       </Canvas>
       <div className="portfolio-world-controls"><span><Move size={15} /> Move Dot with WASD or arrow keys</span><span><MousePointer2 size={15} /> Click a destination to visit</span></div>
       <div className="portfolio-world-mobile">
-        <button aria-label="Move forward" onClick={() => window.dispatchEvent(new KeyboardEvent("keydown", { key: "ArrowUp" }))}>↑</button>
-        <div><button aria-label="Move left" onClick={() => window.dispatchEvent(new KeyboardEvent("keydown", { key: "ArrowLeft" }))}>←</button><button aria-label="Move right" onClick={() => window.dispatchEvent(new KeyboardEvent("keydown", { key: "ArrowRight" }))}>→</button></div>
-        <button aria-label="Move backward" onClick={() => window.dispatchEvent(new KeyboardEvent("keydown", { key: "ArrowDown" }))}>↓</button>
+        <button aria-label="Move forward" onPointerDown={() => window.dispatchEvent(new KeyboardEvent("keydown", { key: "ArrowUp" }))} onPointerUp={() => window.dispatchEvent(new KeyboardEvent("keyup", { key: "ArrowUp" }))} onPointerLeave={() => window.dispatchEvent(new KeyboardEvent("keyup", { key: "ArrowUp" }))}>↑</button>
+        <div><button aria-label="Move left" onPointerDown={() => window.dispatchEvent(new KeyboardEvent("keydown", { key: "ArrowLeft" }))} onPointerUp={() => window.dispatchEvent(new KeyboardEvent("keyup", { key: "ArrowLeft" }))} onPointerLeave={() => window.dispatchEvent(new KeyboardEvent("keyup", { key: "ArrowLeft" }))}>←</button><button aria-label="Move right" onPointerDown={() => window.dispatchEvent(new KeyboardEvent("keydown", { key: "ArrowRight" }))} onPointerUp={() => window.dispatchEvent(new KeyboardEvent("keyup", { key: "ArrowRight" }))} onPointerLeave={() => window.dispatchEvent(new KeyboardEvent("keyup", { key: "ArrowRight" }))}>→</button></div>
+        <button aria-label="Move backward" onPointerDown={() => window.dispatchEvent(new KeyboardEvent("keydown", { key: "ArrowDown" }))} onPointerUp={() => window.dispatchEvent(new KeyboardEvent("keyup", { key: "ArrowDown" }))} onPointerLeave={() => window.dispatchEvent(new KeyboardEvent("keyup", { key: "ArrowDown" }))}>↓</button>
       </div>
     </div>
   );
