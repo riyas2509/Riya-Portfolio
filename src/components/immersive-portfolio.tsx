@@ -4,7 +4,7 @@ import dynamic from "next/dynamic";
 import Link from "next/link";
 import { motion } from "motion/react";
 import { ArrowDown, ArrowUpRight, ArrowRight, MoveUpRight, Sparkles } from "lucide-react";
-import { publishedProjects, profile, contact } from "@/data/portfolio";
+import { publishedProjects, contact } from "@/data/portfolio";
 import { useMotionPreferences } from "@/components/motion-preferences";
 
 const ImmersiveScene = dynamic(() => import("./immersive-scene"), {
