@@ -27,7 +27,7 @@ export default function ImmersivePortfolio() {
         <div className="imm-grid" aria-hidden="true" />
         <div className="imm-hero-meta">
           <span><i className="imm-live-dot" /> AVAILABLE FOR SELECT OPPORTUNITIES</span>
-          <span>AHMEDABAD, INDIA · 2026</span>
+          <span>INDIA · 2026</span>
         </div>
         <div className="imm-hero-copy">
           <motion.p className="imm-kicker" initial="hidden" animate="visible" variants={reveal} transition={transition}>
