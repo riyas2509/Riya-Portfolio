@@ -1,4 +1,6 @@
-# Riya Shah — Little Universe of Big Ideas
+# Riya Shah — Product / AI / Research
+
+A cinematic, immersive portfolio exploring product thinking, human-centred AI, UX and industry research. The homepage uses an original interactive Three.js idea-engine scene, editorial scroll storytelling and a responsive dark visual system. Supporting case studies retain explicit contribution and evidence boundaries.
 
 A personal portfolio for Riya Shah, an AI/ML undergraduate at JG University (expected graduation: 2028), founder of EchoTech and product builder interested in practical AI applications and industry research.
 
@@ -29,6 +31,10 @@ npm run start -- --port 3100
 A production server serves the last completed build. Rebuild and restart it after source changes. Do not run development and production servers on the same port.
 
 If the browser shows **ERR_CONNECTION_REFUSED**, start the local server, wait for **Ready**, and reload. If a port is occupied, stop the existing project server or choose another port; do not stop unrelated processes.
+
+## Visual direction
+
+The current homepage is a fresh editorial direction: deep graphite surfaces, acid-lime signals, orbital 3D geometry, restrained motion and large typographic statements. The interactive 3D scene is lazy-loaded and remains decorative; the content and navigation stay usable without WebGL. Motion follows the system reduced-motion preference. Existing project case studies and supporting routes remain available and use the shared visual system.
 
 ## Pages
 
