@@ -26,8 +26,9 @@ export default function PortfolioCompanion() {
   const cursorY = useSpring(y, { stiffness: 420, damping: 34, mass: 0.35 });
 
   useEffect(() => {
+    document.documentElement.classList.add("has-portfolio-companion");
     const finePointer = window.matchMedia("(pointer: fine)").matches;
-    if (!finePointer || reduced) return;
+    if (!finePointer || reduced) return () => document.documentElement.classList.remove("has-portfolio-companion");
     const move = (event: PointerEvent) => {
       x.set(event.clientX);
       y.set(event.clientY);
